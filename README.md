@@ -1,5 +1,11 @@
 # Churn Analysis & Customer Intelligence
 
+## Live Interactive Dashboard
+
+[View Live Customer Churn Dashboard](https://shubham-chaudhari07.github.io/Churn-Analysis-Customer-Intelligence/customer_churn_dashboard_updated.html)
+
+Explore customer churn trends, business KPIs, customer risk and interactive filters.
+
 ## Project Overview
 
 An end-to-end customer churn analysis project designed to understand customer behavior, identify churn patterns, evaluate customer risk, and develop actionable retention strategies for an OTT subscription business.
